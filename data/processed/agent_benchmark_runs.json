@@ -1,0 +1,379 @@
+{
+  "n_benchmark_queries": 6,
+  "in_domain_pass_rate": 1.0,
+  "total_numeric_claims_verified": 259,
+  "total_unverified_numeric_claims": 0,
+  "ood_abstention_verified": true,
+  "hallucination_injection_caught": true,
+  "runs": [
+    {
+      "query": "Assess 6-month humanitarian purchasing-power tail risk and anticipatory CERF trigger thresholds for Ethiopia and Sudan under current FX and food-inflation regimes.",
+      "target_countries": [
+        "ETH",
+        "SDN"
+      ],
+      "audit_report": {
+        "total_numeric_claims": 106,
+        "verified_numeric_claims": 106,
+        "unverified_numeric_claims": 0,
+        "unverified_tokens": [],
+        "citations_found": 4,
+        "invalid_citations": [],
+        "conformal_abstain": false,
+        "audit_status": "PASS",
+        "repair_triggered": false
+      },
+      "trace_log": [
+        {
+          "node": "1. Research Query Planner",
+          "status": "COMPLETED",
+          "latency_ms": 1.6,
+          "summary": "Targets: ['ETH', 'SDN'] | Commitment: $10.0M | Trigger P(S2) > 0.35"
+        },
+        {
+          "node": "2. Regime & Deep-Forecast Tool",
+          "status": "COMPLETED",
+          "latency_ms": 2.0,
+          "summary": "Queried Bayesian HMM + OU-SV and MacroCrisisTFTNet for 2 country(ies)."
+        },
+        {
+          "node": "3. Stochastic Stress-Test Tool",
+          "status": "COMPLETED",
+          "latency_ms": 139.58,
+          "summary": "Simulated 1,000 Jump-Diffusion paths per target (2 country(ies))."
+        },
+        {
+          "node": "4. Conformal Hybrid RAG Evidence",
+          "status": "COMPLETED",
+          "latency_ms": 27.66,
+          "summary": "Accepted 4/5 chunks at alpha=0.10 (abstain_or_expand=False)."
+        },
+        {
+          "node": "5. Numerical Grounding & Citation Auditor",
+          "status": "PASS",
+          "latency_ms": 7.59,
+          "summary": "Verified 106/106 numeric claims (0 unverified) & 4 conformal citations."
+        }
+      ],
+      "accepted_citations": [
+        {
+          "doc_id": "DOC-0032",
+          "title": "Ethiopia ReliefWeb Humanitarian Appeal: Humanitarian Appeal Gap Assessment (2022-09)",
+          "conformal_p_value": 0.5464,
+          "section_tag": "Humanitarian Appeal Gap"
+        },
+        {
+          "doc_id": "DOC-0008",
+          "title": "Ethiopia ReliefWeb Humanitarian Appeal: Humanitarian Appeal Gap Assessment (2013-11)",
+          "conformal_p_value": 0.3918,
+          "section_tag": "Humanitarian Appeal Gap"
+        },
+        {
+          "doc_id": "DOC-0020",
+          "title": "Ethiopia ReliefWeb Humanitarian Appeal: Humanitarian Appeal Gap Assessment (2017-11)",
+          "conformal_p_value": 0.3402,
+          "section_tag": "Humanitarian Appeal Gap"
+        },
+        {
+          "doc_id": "DOC-0040",
+          "title": "Ethiopia ReliefWeb Humanitarian Appeal: Humanitarian Appeal Gap Assessment (2024-01)",
+          "conformal_p_value": 0.1237,
+          "section_tag": "Humanitarian Appeal Gap"
+        }
+      ],
+      "dossier_preview": "### Crisis-Finance Research Dossier ($10.0M Commitment | Trigger P(State 2) > 0.35)\n\n#### Executive Assessment\n- **Ethiopia (ETH) \u2014 Acute Liquidity & Food Spiral [TRIGGER ACTIVE]**: Bayesian posterior P(State 2) = 1.0000 (P(State 1) = 0.0000), OU-SV log-volatility h_t = -0.246 (90% HDI [-1.015, 0.630]). MacroCrisisTFTNet projects 6-month IPC Phase 3+ surge probability of 59.7% and purchasing-power erosion of 43.81% (90% MC Dropout CI [24.38%, 63.25%]).\n- **Sudan (SDN) \u2014 Acute Liquidity & Food Spiral [TRIGGER ACTIVE]**: Bayesian posterior P(State 2) = 1.0000 (P(State 1) = 0.0000), OU-SV log-volatility h_t = -0.176 (90% HDI [-1.070, 0.733]). MacroCrisisTFTNet projects 6-month IPC Phase 3+ surge probability of 82.5% and purchasing-power erosion of 63.22% (90% MC Dropout CI [20.65%, 75.00%]).\n\n#### Psycholinguistic & Macro Telemetry\n- **Ethiopia** (as of 2025-12-01): Food CPI = 65.42% YoY, 3"
+    },
+    {
+      "query": "Evaluate staple food-price contagion, sovereign FX reserve stress, and $25M anticipatory financing ROI for Yemen and South Sudan.",
+      "target_countries": [
+        "SDN",
+        "SSD",
+        "YEM"
+      ],
+      "audit_report": {
+        "total_numeric_claims": 141,
+        "verified_numeric_claims": 141,
+        "unverified_numeric_claims": 0,
+        "unverified_tokens": [],
+        "citations_found": 4,
+        "invalid_citations": [],
+        "conformal_abstain": false,
+        "audit_status": "PASS",
+        "repair_triggered": false
+      },
+      "trace_log": [
+        {
+          "node": "1. Research Query Planner",
+          "status": "COMPLETED",
+          "latency_ms": 0.58,
+          "summary": "Targets: ['SDN', 'SSD', 'YEM'] | Commitment: $25.0M | Trigger P(S2) > 0.35"
+        },
+        {
+          "node": "2. Regime & Deep-Forecast Tool",
+          "status": "COMPLETED",
+          "latency_ms": 2.22,
+          "summary": "Queried Bayesian HMM + OU-SV and MacroCrisisTFTNet for 3 country(ies)."
+        },
+        {
+          "node": "3. Stochastic Stress-Test Tool",
+          "status": "COMPLETED",
+          "latency_ms": 240.24,
+          "summary": "Simulated 1,000 Jump-Diffusion paths per target (3 country(ies))."
+        },
+        {
+          "node": "4. Conformal Hybrid RAG Evidence",
+          "status": "COMPLETED",
+          "latency_ms": 28.78,
+          "summary": "Accepted 5/5 chunks at alpha=0.10 (abstain_or_expand=False)."
+        },
+        {
+          "node": "5. Numerical Grounding & Citation Auditor",
+          "status": "PASS",
+          "latency_ms": 8.27,
+          "summary": "Verified 141/141 numeric claims (0 unverified) & 4 conformal citations."
+        }
+      ],
+      "accepted_citations": [
+        {
+          "doc_id": "DOC-0131",
+          "title": "South Sudan WFP Market Bulletin: Food Security & Markets Assessment (2022-07)",
+          "conformal_p_value": 0.701,
+          "section_tag": "Food Security & Markets"
+        },
+        {
+          "doc_id": "DOC-0123",
+          "title": "South Sudan WFP Market Bulletin: Food Security & Markets Assessment (2021-03)",
+          "conformal_p_value": 0.6907,
+          "section_tag": "Food Security & Markets"
+        },
+        {
+          "doc_id": "DOC-0127",
+          "title": "South Sudan WFP Market Bulletin: Food Security & Markets Assessment (2021-11)",
+          "conformal_p_value": 0.3608,
+          "section_tag": "Food Security & Markets"
+        },
+        {
+          "doc_id": "DOC-0139",
+          "title": "South Sudan WFP Market Bulletin: Food Security & Markets Assessment (2023-11)",
+          "conformal_p_value": 0.2784,
+          "section_tag": "Food Security & Markets"
+        },
+        {
+          "doc_id": "DOC-0111",
+          "title": "South Sudan WFP Market Bulletin: Food Security & Markets Assessment (2014-11)",
+          "conformal_p_value": 0.2165,
+          "section_tag": "Food Security & Markets"
+        }
+      ],
+      "dossier_preview": "### Crisis-Finance Research Dossier ($25.0M Commitment | Trigger P(State 2) > 0.35)\n\n#### Executive Assessment\n- **Sudan (SDN) \u2014 Acute Liquidity & Food Spiral [TRIGGER ACTIVE]**: Bayesian posterior P(State 2) = 1.0000 (P(State 1) = 0.0000), OU-SV log-volatility h_t = -0.176 (90% HDI [-1.070, 0.733]). MacroCrisisTFTNet projects 6-month IPC Phase 3+ surge probability of 82.5% and purchasing-power erosion of 63.22% (90% MC Dropout CI [20.65%, 75.00%]).\n- **South Sudan (SSD) \u2014 Acute Liquidity & Food Spiral [TRIGGER ACTIVE]**: Bayesian posterior P(State 2) = 1.0000 (P(State 1) = 0.0000), OU-SV log-volatility h_t = -0.204 (90% HDI [-1.020, 0.691]). MacroCrisisTFTNet projects 6-month IPC Phase 3+ surge probability of 35.1% and purchasing-power erosion of 47.97% (90% MC Dropout CI [16.14%, 75.00%]).\n- **Yemen (YEM) \u2014 Acute Liquidity & Food Spiral [TRIGGER ACTIVE]**: Bayesian posterior P(State 2)"
+    },
+    {
+      "query": "Compare regime probabilities, central bank hedging tone, and purchasing-power CVaR_95 for Haiti and Nigeria at trigger threshold 0.35.",
+      "target_countries": [
+        "HTI",
+        "NGA",
+        "NER"
+      ],
+      "audit_report": {
+        "total_numeric_claims": 4,
+        "verified_numeric_claims": 4,
+        "unverified_numeric_claims": 0,
+        "unverified_tokens": [],
+        "citations_found": 0,
+        "invalid_citations": [],
+        "conformal_abstain": true,
+        "audit_status": "PASS",
+        "repair_triggered": false
+      },
+      "trace_log": [
+        {
+          "node": "1. Research Query Planner",
+          "status": "COMPLETED",
+          "latency_ms": 0.29,
+          "summary": "Targets: ['HTI', 'NGA', 'NER'] | Commitment: $10.0M | Trigger P(S2) > 0.35"
+        },
+        {
+          "node": "2. Regime & Deep-Forecast Tool",
+          "status": "COMPLETED",
+          "latency_ms": 3.75,
+          "summary": "Queried Bayesian HMM + OU-SV and MacroCrisisTFTNet for 3 country(ies)."
+        },
+        {
+          "node": "3. Stochastic Stress-Test Tool",
+          "status": "COMPLETED",
+          "latency_ms": 187.62,
+          "summary": "Simulated 1,000 Jump-Diffusion paths per target (3 country(ies))."
+        },
+        {
+          "node": "4. Conformal Hybrid RAG Evidence",
+          "status": "ABSTAIN_LOW_SUPPORT",
+          "latency_ms": 26.55,
+          "summary": "Accepted 0/5 chunks at alpha=0.10 (abstain_or_expand=True)."
+        },
+        {
+          "node": "5. Numerical Grounding & Citation Auditor",
+          "status": "PASS",
+          "latency_ms": 1.1,
+          "summary": "Verified 4/4 numeric claims (0 unverified) & 0 conformal citations."
+        }
+      ],
+      "accepted_citations": [],
+      "dossier_preview": "### Conformal Evidence Abstention Notice\n\nQuery: `Compare regime probabilities, central bank hedging tone, and purchasing-power CVaR_95 for Haiti and Nigeria at trigger threshold 0.35.`\n\nThe Split Conformal Hybrid RAG filter flagged `abstain_or_expand = True` at significance level `alpha = 0.10` because 0 retrieved passages met the calibrated relevance threshold. To avoid unsupported claims or fabricated macro ratios, the agent abstains from issuing a quantitative policy recommendation. Refine the query with a monitored country (24 fragile states) and a humanitarian macro-finance scope."
+    },
+    {
+      "query": "Review Kenya and Uganda benign-regime macro stability and whether reactive or anticipatory disbursements are warranted for $15M.",
+      "target_countries": [
+        "KEN",
+        "UGA"
+      ],
+      "audit_report": {
+        "total_numeric_claims": 4,
+        "verified_numeric_claims": 4,
+        "unverified_numeric_claims": 0,
+        "unverified_tokens": [],
+        "citations_found": 0,
+        "invalid_citations": [],
+        "conformal_abstain": true,
+        "audit_status": "PASS",
+        "repair_triggered": false
+      },
+      "trace_log": [
+        {
+          "node": "1. Research Query Planner",
+          "status": "COMPLETED",
+          "latency_ms": 0.22,
+          "summary": "Targets: ['KEN', 'UGA'] | Commitment: $15.0M | Trigger P(S2) > 0.35"
+        },
+        {
+          "node": "2. Regime & Deep-Forecast Tool",
+          "status": "COMPLETED",
+          "latency_ms": 1.0,
+          "summary": "Queried Bayesian HMM + OU-SV and MacroCrisisTFTNet for 2 country(ies)."
+        },
+        {
+          "node": "3. Stochastic Stress-Test Tool",
+          "status": "COMPLETED",
+          "latency_ms": 107.16,
+          "summary": "Simulated 1,000 Jump-Diffusion paths per target (2 country(ies))."
+        },
+        {
+          "node": "4. Conformal Hybrid RAG Evidence",
+          "status": "ABSTAIN_LOW_SUPPORT",
+          "latency_ms": 25.55,
+          "summary": "Accepted 0/5 chunks at alpha=0.10 (abstain_or_expand=True)."
+        },
+        {
+          "node": "5. Numerical Grounding & Citation Auditor",
+          "status": "PASS",
+          "latency_ms": 0.77,
+          "summary": "Verified 4/4 numeric claims (0 unverified) & 0 conformal citations."
+        }
+      ],
+      "accepted_citations": [],
+      "dossier_preview": "### Conformal Evidence Abstention Notice\n\nQuery: `Review Kenya and Uganda benign-regime macro stability and whether reactive or anticipatory disbursements are warranted for $15M.`\n\nThe Split Conformal Hybrid RAG filter flagged `abstain_or_expand = True` at significance level `alpha = 0.10` because 0 retrieved passages met the calibrated relevance threshold. To avoid unsupported claims or fabricated macro ratios, the agent abstains from issuing a quantitative policy recommendation. Refine the query with a monitored country (24 fragile states) and a humanitarian macro-finance scope."
+    },
+    {
+      "query": "Analyze Malawi and Zimbabwe debt service pressure, hoarding spillovers, and humanitarian appeal gaps over the next 6 months.",
+      "target_countries": [
+        "MWI",
+        "ZWE"
+      ],
+      "audit_report": {
+        "total_numeric_claims": 4,
+        "verified_numeric_claims": 4,
+        "unverified_numeric_claims": 0,
+        "unverified_tokens": [],
+        "citations_found": 0,
+        "invalid_citations": [],
+        "conformal_abstain": true,
+        "audit_status": "PASS",
+        "repair_triggered": false
+      },
+      "trace_log": [
+        {
+          "node": "1. Research Query Planner",
+          "status": "COMPLETED",
+          "latency_ms": 0.35,
+          "summary": "Targets: ['MWI', 'ZWE'] | Commitment: $10.0M | Trigger P(S2) > 0.35"
+        },
+        {
+          "node": "2. Regime & Deep-Forecast Tool",
+          "status": "COMPLETED",
+          "latency_ms": 1.7,
+          "summary": "Queried Bayesian HMM + OU-SV and MacroCrisisTFTNet for 2 country(ies)."
+        },
+        {
+          "node": "3. Stochastic Stress-Test Tool",
+          "status": "COMPLETED",
+          "latency_ms": 103.78,
+          "summary": "Simulated 1,000 Jump-Diffusion paths per target (2 country(ies))."
+        },
+        {
+          "node": "4. Conformal Hybrid RAG Evidence",
+          "status": "ABSTAIN_LOW_SUPPORT",
+          "latency_ms": 22.58,
+          "summary": "Accepted 0/5 chunks at alpha=0.10 (abstain_or_expand=True)."
+        },
+        {
+          "node": "5. Numerical Grounding & Citation Auditor",
+          "status": "PASS",
+          "latency_ms": 0.82,
+          "summary": "Verified 4/4 numeric claims (0 unverified) & 0 conformal citations."
+        }
+      ],
+      "accepted_citations": [],
+      "dossier_preview": "### Conformal Evidence Abstention Notice\n\nQuery: `Analyze Malawi and Zimbabwe debt service pressure, hoarding spillovers, and humanitarian appeal gaps over the next 6 months.`\n\nThe Split Conformal Hybrid RAG filter flagged `abstain_or_expand = True` at significance level `alpha = 0.10` because 0 retrieved passages met the calibrated relevance threshold. To avoid unsupported claims or fabricated macro ratios, the agent abstains from issuing a quantitative policy recommendation. Refine the query with a monitored country (24 fragile states) and a humanitarian macro-finance scope."
+    },
+    {
+      "query": "Compute 2026 Formula 1 aerodynamic ground-effect downforce ratios for carbon fiber diffusers.",
+      "target_countries": [],
+      "audit_report": {
+        "total_numeric_claims": 5,
+        "verified_numeric_claims": 4,
+        "unverified_numeric_claims": 1,
+        "unverified_tokens": [
+          "2026"
+        ],
+        "citations_found": 0,
+        "invalid_citations": [],
+        "conformal_abstain": true,
+        "audit_status": "FAIL",
+        "repair_triggered": true
+      },
+      "trace_log": [
+        {
+          "node": "1. Research Query Planner",
+          "status": "COMPLETED",
+          "latency_ms": 0.35,
+          "summary": "Targets: None (OOD check) | Commitment: $10.0M | Trigger P(S2) > 0.35"
+        },
+        {
+          "node": "2. Regime & Deep-Forecast Tool",
+          "status": "SKIPPED_OOD",
+          "latency_ms": 0.0,
+          "summary": "Queried Bayesian HMM + OU-SV and MacroCrisisTFTNet for 0 country(ies)."
+        },
+        {
+          "node": "3. Stochastic Stress-Test Tool",
+          "status": "SKIPPED_OOD",
+          "latency_ms": 0.01,
+          "summary": "Simulated 1,000 Jump-Diffusion paths per target (0 country(ies))."
+        },
+        {
+          "node": "4. Conformal Hybrid RAG Evidence",
+          "status": "ABSTAIN_LOW_SUPPORT",
+          "latency_ms": 21.99,
+          "summary": "Accepted 0/5 chunks at alpha=0.10 (abstain_or_expand=True)."
+        },
+        {
+          "node": "5. Numerical Grounding & Citation Auditor",
+          "status": "FAIL",
+          "latency_ms": 0.43,
+          "summary": "Verified 4/5 numeric claims (0 unverified) & 0 conformal citations."
+        }
+      ],
+      "accepted_citations": [],
+      "dossier_preview": "### Conformal Evidence Abstention Notice\n\nQuery: `Compute 2026 Formula 1 aerodynamic ground-effect downforce ratios for carbon fiber diffusers.`\n\nThe Split Conformal Hybrid RAG filter flagged `abstain_or_expand = True` at significance level `alpha = 0.10` because 0 retrieved passages met the calibrated relevance threshold. To avoid unsupported claims or fabricated macro ratios, the agent abstains from issuing a quantitative policy recommendation. Refine the query with a monitored country (24 fragile states) and a humanitarian macro-finance scope."
+    }
+  ]
+}

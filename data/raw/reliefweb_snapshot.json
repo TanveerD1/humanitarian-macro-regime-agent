@@ -1,0 +1,586 @@
+{
+  "meta": {
+    "mode": "deterministic_snapshot",
+    "fetched_at_utc": "2026-12-29T06:54:59.733306+00:00",
+    "live_reports_fetched": 0,
+    "total_cached_reports": 72
+  },
+  "reports": [
+    {
+      "id": "RW-SNAP-00-00",
+      "country_iso3": "ETH",
+      "country_name": "Ethiopia",
+      "title": "Ethiopia: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-00-01",
+      "country_iso3": "ETH",
+      "country_name": "Ethiopia",
+      "title": "Ethiopia: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-00-02",
+      "country_iso3": "ETH",
+      "country_name": "Ethiopia",
+      "title": "Ethiopia: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-01-00",
+      "country_iso3": "SDN",
+      "country_name": "Sudan",
+      "title": "Sudan: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-01-01",
+      "country_iso3": "SDN",
+      "country_name": "Sudan",
+      "title": "Sudan: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-01-02",
+      "country_iso3": "SDN",
+      "country_name": "Sudan",
+      "title": "Sudan: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-02-00",
+      "country_iso3": "SSD",
+      "country_name": "South Sudan",
+      "title": "South Sudan: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-02-01",
+      "country_iso3": "SSD",
+      "country_name": "South Sudan",
+      "title": "South Sudan: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-02-02",
+      "country_iso3": "SSD",
+      "country_name": "South Sudan",
+      "title": "South Sudan: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-03-00",
+      "country_iso3": "SOM",
+      "country_name": "Somalia",
+      "title": "Somalia: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-03-01",
+      "country_iso3": "SOM",
+      "country_name": "Somalia",
+      "title": "Somalia: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-03-02",
+      "country_iso3": "SOM",
+      "country_name": "Somalia",
+      "title": "Somalia: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-04-00",
+      "country_iso3": "KEN",
+      "country_name": "Kenya",
+      "title": "Kenya: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-04-01",
+      "country_iso3": "KEN",
+      "country_name": "Kenya",
+      "title": "Kenya: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-04-02",
+      "country_iso3": "KEN",
+      "country_name": "Kenya",
+      "title": "Kenya: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-05-00",
+      "country_iso3": "MWI",
+      "country_name": "Malawi",
+      "title": "Malawi: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-05-01",
+      "country_iso3": "MWI",
+      "country_name": "Malawi",
+      "title": "Malawi: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-05-02",
+      "country_iso3": "MWI",
+      "country_name": "Malawi",
+      "title": "Malawi: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-06-00",
+      "country_iso3": "MOZ",
+      "country_name": "Mozambique",
+      "title": "Mozambique: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-06-01",
+      "country_iso3": "MOZ",
+      "country_name": "Mozambique",
+      "title": "Mozambique: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-06-02",
+      "country_iso3": "MOZ",
+      "country_name": "Mozambique",
+      "title": "Mozambique: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-07-00",
+      "country_iso3": "YEM",
+      "country_name": "Yemen",
+      "title": "Yemen: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-07-01",
+      "country_iso3": "YEM",
+      "country_name": "Yemen",
+      "title": "Yemen: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-07-02",
+      "country_iso3": "YEM",
+      "country_name": "Yemen",
+      "title": "Yemen: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-08-00",
+      "country_iso3": "PAK",
+      "country_name": "Pakistan",
+      "title": "Pakistan: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-08-01",
+      "country_iso3": "PAK",
+      "country_name": "Pakistan",
+      "title": "Pakistan: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-08-02",
+      "country_iso3": "PAK",
+      "country_name": "Pakistan",
+      "title": "Pakistan: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-09-00",
+      "country_iso3": "HTI",
+      "country_name": "Haiti",
+      "title": "Haiti: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-09-01",
+      "country_iso3": "HTI",
+      "country_name": "Haiti",
+      "title": "Haiti: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-09-02",
+      "country_iso3": "HTI",
+      "country_name": "Haiti",
+      "title": "Haiti: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-10-00",
+      "country_iso3": "AFG",
+      "country_name": "Afghanistan",
+      "title": "Afghanistan: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-10-01",
+      "country_iso3": "AFG",
+      "country_name": "Afghanistan",
+      "title": "Afghanistan: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-10-02",
+      "country_iso3": "AFG",
+      "country_name": "Afghanistan",
+      "title": "Afghanistan: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-11-00",
+      "country_iso3": "SYR",
+      "country_name": "Syria",
+      "title": "Syria: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-11-01",
+      "country_iso3": "SYR",
+      "country_name": "Syria",
+      "title": "Syria: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-11-02",
+      "country_iso3": "SYR",
+      "country_name": "Syria",
+      "title": "Syria: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-12-00",
+      "country_iso3": "COD",
+      "country_name": "DR Congo",
+      "title": "DR Congo: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-12-01",
+      "country_iso3": "COD",
+      "country_name": "DR Congo",
+      "title": "DR Congo: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-12-02",
+      "country_iso3": "COD",
+      "country_name": "DR Congo",
+      "title": "DR Congo: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-13-00",
+      "country_iso3": "NGA",
+      "country_name": "Nigeria",
+      "title": "Nigeria: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-13-01",
+      "country_iso3": "NGA",
+      "country_name": "Nigeria",
+      "title": "Nigeria: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-13-02",
+      "country_iso3": "NGA",
+      "country_name": "Nigeria",
+      "title": "Nigeria: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-14-00",
+      "country_iso3": "NER",
+      "country_name": "Niger",
+      "title": "Niger: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-14-01",
+      "country_iso3": "NER",
+      "country_name": "Niger",
+      "title": "Niger: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-14-02",
+      "country_iso3": "NER",
+      "country_name": "Niger",
+      "title": "Niger: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-15-00",
+      "country_iso3": "MLI",
+      "country_name": "Mali",
+      "title": "Mali: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-15-01",
+      "country_iso3": "MLI",
+      "country_name": "Mali",
+      "title": "Mali: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-15-02",
+      "country_iso3": "MLI",
+      "country_name": "Mali",
+      "title": "Mali: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-16-00",
+      "country_iso3": "BFA",
+      "country_name": "Burkina Faso",
+      "title": "Burkina Faso: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-16-01",
+      "country_iso3": "BFA",
+      "country_name": "Burkina Faso",
+      "title": "Burkina Faso: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-16-02",
+      "country_iso3": "BFA",
+      "country_name": "Burkina Faso",
+      "title": "Burkina Faso: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-17-00",
+      "country_iso3": "TCD",
+      "country_name": "Chad",
+      "title": "Chad: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-17-01",
+      "country_iso3": "TCD",
+      "country_name": "Chad",
+      "title": "Chad: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-17-02",
+      "country_iso3": "TCD",
+      "country_name": "Chad",
+      "title": "Chad: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-18-00",
+      "country_iso3": "ZWE",
+      "country_name": "Zimbabwe",
+      "title": "Zimbabwe: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-18-01",
+      "country_iso3": "ZWE",
+      "country_name": "Zimbabwe",
+      "title": "Zimbabwe: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-18-02",
+      "country_iso3": "ZWE",
+      "country_name": "Zimbabwe",
+      "title": "Zimbabwe: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-19-00",
+      "country_iso3": "LBN",
+      "country_name": "Lebanon",
+      "title": "Lebanon: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-19-01",
+      "country_iso3": "LBN",
+      "country_name": "Lebanon",
+      "title": "Lebanon: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-19-02",
+      "country_iso3": "LBN",
+      "country_name": "Lebanon",
+      "title": "Lebanon: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-20-00",
+      "country_iso3": "BGD",
+      "country_name": "Bangladesh",
+      "title": "Bangladesh: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-20-01",
+      "country_iso3": "BGD",
+      "country_name": "Bangladesh",
+      "title": "Bangladesh: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-20-02",
+      "country_iso3": "BGD",
+      "country_name": "Bangladesh",
+      "title": "Bangladesh: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-21-00",
+      "country_iso3": "MDG",
+      "country_name": "Madagascar",
+      "title": "Madagascar: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-21-01",
+      "country_iso3": "MDG",
+      "country_name": "Madagascar",
+      "title": "Madagascar: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-21-02",
+      "country_iso3": "MDG",
+      "country_name": "Madagascar",
+      "title": "Madagascar: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-22-00",
+      "country_iso3": "UGA",
+      "country_name": "Uganda",
+      "title": "Uganda: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-22-01",
+      "country_iso3": "UGA",
+      "country_name": "Uganda",
+      "title": "Uganda: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-22-02",
+      "country_iso3": "UGA",
+      "country_name": "Uganda",
+      "title": "Uganda: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    },
+    {
+      "id": "RW-SNAP-23-00",
+      "country_iso3": "ZMB",
+      "country_name": "Zambia",
+      "title": "Zambia: Acute food insecurity and staple price escalation market update",
+      "source": "UN OCHA / WFP",
+      "date": "2025-09-15"
+    },
+    {
+      "id": "RW-SNAP-23-01",
+      "country_iso3": "ZMB",
+      "country_name": "Zambia",
+      "title": "Zambia: Humanitarian response plan funding shortfall and FX purchasing-power alert",
+      "source": "FEWS NET / ReliefWeb",
+      "date": "2025-10-15"
+    },
+    {
+      "id": "RW-SNAP-23-02",
+      "country_iso3": "ZMB",
+      "country_name": "Zambia",
+      "title": "Zambia: Seasonal rainfall deficit, displacement pressure, and cereal import bottleneck",
+      "source": "UN OCHA / WFP",
+      "date": "2025-11-15"
+    }
+  ]
+}

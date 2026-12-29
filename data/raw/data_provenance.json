@@ -1,0 +1,29 @@
+{
+  "n_countries": 24,
+  "n_months": 180,
+  "panel_rows": 4320,
+  "corpus_docs": 1200,
+  "world_bank": {
+    "mode": "deterministic_snapshot",
+    "fetched_at_utc": "2026-12-29T06:54:58.149060+00:00",
+    "live_countries_populated": 0,
+    "indicator_hits": {
+      "FP.CPI.TOTL.ZG": 0,
+      "PA.NUS.FCRF": 0,
+      "AG.PRD.FOOD.XD": 0,
+      "DT.TDS.DECT.EX.ZS": 0
+    },
+    "indicators": [
+      "FP.CPI.TOTL.ZG",
+      "PA.NUS.FCRF",
+      "AG.PRD.FOOD.XD",
+      "DT.TDS.DECT.EX.ZS"
+    ]
+  },
+  "reliefweb": {
+    "mode": "deterministic_snapshot",
+    "fetched_at_utc": "2026-12-29T06:54:59.733306+00:00",
+    "live_reports_fetched": 0,
+    "total_cached_reports": 72
+  }
+}

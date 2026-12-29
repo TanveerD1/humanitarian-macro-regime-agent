@@ -1,0 +1,112 @@
+{
+  "nominal_coverage": 0.9,
+  "calibration_size": 576,
+  "test_size": 576,
+  "conformal_reg_quantile": 12.1088,
+  "conformal_reg_coverage": 0.9375,
+  "conformal_reg_avg_width_pp": 30.299,
+  "conformal_cls_quantile": 0.8203,
+  "conformal_cls_coverage": 0.9427,
+  "conformal_cls_avg_set_size": 1.674,
+  "adaptive_diagnostics": {
+    "volatile_countries_count": 12,
+    "calm_countries_count": 12,
+    "volatile_reg_coverage": 0.9514,
+    "calm_reg_coverage": 0.9236,
+    "volatile_reg_avg_width_pp": 32.808,
+    "calm_reg_avg_width_pp": 27.789,
+    "volatile_cls_avg_set_size": 1.677,
+    "calm_cls_avg_set_size": 1.67,
+    "volatile_cls_coverage": 0.941,
+    "calm_cls_coverage": 0.9444
+  },
+  "top_features": [
+    {
+      "feature": "food_cpi_yoy_std6",
+      "importance": 319
+    },
+    {
+      "feature": "fx_depreciation_3m_std6",
+      "importance": 290
+    },
+    {
+      "feature": "tone_policy_hedging_std",
+      "importance": 281
+    },
+    {
+      "feature": "ipc3plus_share_pct",
+      "importance": 249
+    },
+    {
+      "feature": "tone_donor_fatigue",
+      "importance": 234
+    },
+    {
+      "feature": "fx_depreciation_3m_ma3",
+      "importance": 229
+    },
+    {
+      "feature": "sv_log_vol_mean_ma3",
+      "importance": 229
+    },
+    {
+      "feature": "tone_policy_hedging_mom3",
+      "importance": 220
+    },
+    {
+      "feature": "rainfall_spi",
+      "importance": 211
+    },
+    {
+      "feature": "tone_liquidity_stress",
+      "importance": 210
+    }
+  ],
+  "benchmark_table": [
+    {
+      "model": "LightGBM (Tabular ML)",
+      "auroc_6m": 0.8004,
+      "brier_6m": 0.1921,
+      "rmse_pp_6m": 8.1629,
+      "mae_pp_6m": 6.1068,
+      "coverage_90": 0.9375,
+      "uncertainty_method": "Split Conformal"
+    },
+    {
+      "model": "HistGradientBoosting (Tabular ML)",
+      "auroc_6m": 0.8007,
+      "brier_6m": 0.1928,
+      "rmse_pp_6m": 8.3261,
+      "mae_pp_6m": 6.2226,
+      "coverage_90": 0.9375,
+      "uncertainty_method": "Split Conformal"
+    },
+    {
+      "model": "Tabular Ensemble (LGB + HistGB + Conformal)",
+      "auroc_6m": 0.8026,
+      "brier_6m": 0.191,
+      "rmse_pp_6m": 8.2045,
+      "mae_pp_6m": 6.1359,
+      "coverage_90": 0.9375,
+      "uncertainty_method": "Locally Weighted Split Conformal"
+    },
+    {
+      "model": "MacroCrisisTFTNet (PyTorch Attention + Bi-GRU)",
+      "auroc_6m": 0.787,
+      "brier_6m": 0.2083,
+      "rmse_pp_6m": 8.2385,
+      "mae_pp_6m": 6.3335,
+      "coverage_90": 0.9306,
+      "uncertainty_method": "Calibrated MC Dropout (T=30)"
+    },
+    {
+      "model": "Bayesian 3-State HMM + OU-SV (FFBS + PF)",
+      "auroc_6m": 0.6935,
+      "brier_6m": 0.2202,
+      "rmse_pp_6m": null,
+      "mae_pp_6m": null,
+      "coverage_90": 0.9896,
+      "uncertainty_method": "90% Posterior HDI (N_p=400)"
+    }
+  ]
+}

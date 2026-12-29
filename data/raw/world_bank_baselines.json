@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "mode": "deterministic_snapshot",
+    "fetched_at_utc": "2026-12-29T06:54:58.149060+00:00",
+    "live_countries_populated": 0,
+    "indicator_hits": {
+      "FP.CPI.TOTL.ZG": 0,
+      "PA.NUS.FCRF": 0,
+      "AG.PRD.FOOD.XD": 0,
+      "DT.TDS.DECT.EX.ZS": 0
+    },
+    "indicators": [
+      "FP.CPI.TOTL.ZG",
+      "PA.NUS.FCRF",
+      "AG.PRD.FOOD.XD",
+      "DT.TDS.DECT.EX.ZS"
+    ]
+  },
+  "countries": {
+    "ETH": {
+      "cpi_inflation_pct": 26.8,
+      "fx_lcu_per_usd": 277.95,
+      "food_prod_index": 118.4,
+      "debt_service_pct_exports": 24.5,
+      "source": "deterministic_snapshot"
+    },
+    "SDN": {
+      "cpi_inflation_pct": 64.0,
+      "fx_lcu_per_usd": 74.4,
+      "food_prod_index": 96.2,
+      "debt_service_pct_exports": 18.2,
+      "source": "deterministic_snapshot"
+    },
+    "SSD": {
+      "cpi_inflation_pct": 38.5,
+      "fx_lcu_per_usd": 599.95,
+      "food_prod_index": 92.0,
+      "debt_service_pct_exports": 15.8,
+      "source": "deterministic_snapshot"
+    },
+    "SOM": {
+      "cpi_inflation_pct": 14.2,
+      "fx_lcu_per_usd": 343.5,
+      "food_prod_index": 98.5,
+      "debt_service_pct_exports": 19.0,
+      "source": "deterministic_snapshot"
+    },
+    "KEN": {
+      "cpi_inflation_pct": 7.6,
+      "fx_lcu_per_usd": 950.7,
+      "food_prod_index": 114.0,
+      "debt_service_pct_exports": 29.4,
+      "source": "deterministic_snapshot"
+    },
+    "MWI": {
+      "cpi_inflation_pct": 24.4,
+      "fx_lcu_per_usd": 701.15,
+      "food_prod_index": 110.2,
+      "debt_service_pct_exports": 16.4,
+      "source": "deterministic_snapshot"
+    },
+    "MOZ": {
+      "cpi_inflation_pct": 8.9,
+      "fx_lcu_per_usd": 166.4,
+      "food_prod_index": 112.5,
+      "debt_service_pct_exports": 14.8,
+      "source": "deterministic_snapshot"
+    },
+    "YEM": {
+      "cpi_inflation_pct": 31.0,
+      "fx_lcu_per_usd": 223.9,
+      "food_prod_index": 89.4,
+      "debt_service_pct_exports": 17.5,
+      "source": "deterministic_snapshot"
+    },
+    "PAK": {
+      "cpi_inflation_pct": 21.5,
+      "fx_lcu_per_usd": 310.15,
+      "food_prod_index": 121.0,
+      "debt_service_pct_exports": 34.2,
+      "source": "deterministic_snapshot"
+    },
+    "HTI": {
+      "cpi_inflation_pct": 27.2,
+      "fx_lcu_per_usd": 207.8,
+      "food_prod_index": 95.8,
+      "debt_service_pct_exports": 12.1,
+      "source": "deterministic_snapshot"
+    },
+    "AFG": {
+      "cpi_inflation_pct": 13.8,
+      "fx_lcu_per_usd": 763.25,
+      "food_prod_index": 104.5,
+      "debt_service_pct_exports": 11.4,
+      "source": "deterministic_snapshot"
+    },
+    "SYR": {
+      "cpi_inflation_pct": 54.0,
+      "fx_lcu_per_usd": 144.55,
+      "food_prod_index": 84.5,
+      "debt_service_pct_exports": 21.0,
+      "source": "deterministic_snapshot"
+    },
+    "COD": {
+      "cpi_inflation_pct": 17.6,
+      "fx_lcu_per_usd": 233.1,
+      "food_prod_index": 115.0,
+      "debt_service_pct_exports": 9.8,
+      "source": "deterministic_snapshot"
+    },
+    "NGA": {
+      "cpi_inflation_pct": 24.8,
+      "fx_lcu_per_usd": 355.0,
+      "food_prod_index": 119.8,
+      "debt_service_pct_exports": 22.8,
+      "source": "deterministic_snapshot"
+    },
+    "NER": {
+      "cpi_inflation_pct": 7.4,
+      "fx_lcu_per_usd": 709.2,
+      "food_prod_index": 113.2,
+      "debt_service_pct_exports": 18.6,
+      "source": "deterministic_snapshot"
+    },
+    "MLI": {
+      "cpi_inflation_pct": 6.8,
+      "fx_lcu_per_usd": 585.0,
+      "food_prod_index": 116.4,
+      "debt_service_pct_exports": 17.2,
+      "source": "deterministic_snapshot"
+    },
+    "BFA": {
+      "cpi_inflation_pct": 7.1,
+      "fx_lcu_per_usd": 402.15,
+      "food_prod_index": 111.8,
+      "debt_service_pct_exports": 16.5,
+      "source": "deterministic_snapshot"
+    },
+    "TCD": {
+      "cpi_inflation_pct": 8.6,
+      "fx_lcu_per_usd": 982.9,
+      "food_prod_index": 108.9,
+      "debt_service_pct_exports": 15.9,
+      "source": "deterministic_snapshot"
+    },
+    "ZWE": {
+      "cpi_inflation_pct": 48.0,
+      "fx_lcu_per_usd": 521.75,
+      "food_prod_index": 103.5,
+      "debt_service_pct_exports": 23.4,
+      "source": "deterministic_snapshot"
+    },
+    "LBN": {
+      "cpi_inflation_pct": 58.0,
+      "fx_lcu_per_usd": 690.8,
+      "food_prod_index": 97.4,
+      "debt_service_pct_exports": 38.5,
+      "source": "deterministic_snapshot"
+    },
+    "BGD": {
+      "cpi_inflation_pct": 9.4,
+      "fx_lcu_per_usd": 880.55,
+      "food_prod_index": 124.2,
+      "debt_service_pct_exports": 13.8,
+      "source": "deterministic_snapshot"
+    },
+    "MDG": {
+      "cpi_inflation_pct": 9.8,
+      "fx_lcu_per_usd": 420.55,
+      "food_prod_index": 107.6,
+      "debt_service_pct_exports": 12.6,
+      "source": "deterministic_snapshot"
+    },
+    "UGA": {
+      "cpi_inflation_pct": 5.9,
+      "fx_lcu_per_usd": 650.55,
+      "food_prod_index": 117.5,
+      "debt_service_pct_exports": 20.1,
+      "source": "deterministic_snapshot"
+    },
+    "ZMB": {
+      "cpi_inflation_pct": 13.4,
+      "fx_lcu_per_usd": 521.75,
+      "food_prod_index": 112.1,
+      "debt_service_pct_exports": 31.8,
+      "source": "deterministic_snapshot"
+    }
+  }
+}

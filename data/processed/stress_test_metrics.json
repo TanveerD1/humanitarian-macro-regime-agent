@@ -1,0 +1,33 @@
+{
+  "n_sim_per_country": 1000,
+  "horizon_months": 6,
+  "trigger_threshold": 0.35,
+  "commitment_usd_baseline": 10000000.0,
+  "countries_triggered": 16,
+  "triggered_iso3": [
+    "SDN",
+    "LBN",
+    "SYR",
+    "ZWE",
+    "SSD",
+    "YEM",
+    "ETH",
+    "NGA",
+    "HTI",
+    "MWI",
+    "ZMB",
+    "COD",
+    "SOM",
+    "AFG",
+    "PAK",
+    "TCD"
+  ],
+  "mean_reactive_cvar95_triggered": 55.02,
+  "mean_buffer_cvar95_triggered": 54.11,
+  "mean_anticipatory_cvar95_triggered": 28.18,
+  "mean_cvar95_reduction_pp_triggered": 26.83,
+  "mean_add_beneficiaries_per_10m_triggered": 16803.0,
+  "top_risk_country": "Sudan",
+  "top_risk_reactive_cvar95": 64.82,
+  "top_risk_add_beneficiaries_10m": 26207.0
+}

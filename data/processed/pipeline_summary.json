@@ -1,0 +1,548 @@
+{
+  "pipeline_runtime_seconds": 156.75,
+  "offline_mode": true,
+  "data_provenance": {
+    "n_countries": 24,
+    "n_months": 180,
+    "panel_rows": 4320,
+    "corpus_docs": 1200,
+    "world_bank": {
+      "mode": "deterministic_snapshot",
+      "fetched_at_utc": "2026-12-29T06:54:58.149060+00:00",
+      "live_countries_populated": 0,
+      "indicator_hits": {
+        "FP.CPI.TOTL.ZG": 0,
+        "PA.NUS.FCRF": 0,
+        "AG.PRD.FOOD.XD": 0,
+        "DT.TDS.DECT.EX.ZS": 0
+      },
+      "indicators": [
+        "FP.CPI.TOTL.ZG",
+        "PA.NUS.FCRF",
+        "AG.PRD.FOOD.XD",
+        "DT.TDS.DECT.EX.ZS"
+      ]
+    },
+    "reliefweb": {
+      "mode": "deterministic_snapshot",
+      "fetched_at_utc": "2026-12-29T06:54:59.733306+00:00",
+      "live_reports_fetched": 0,
+      "total_cached_reports": 72
+    }
+  },
+  "module1_psycholinguistic_tone": {
+    "mc_passes": 30,
+    "docs_scored": 1200,
+    "heldout_docs": 408,
+    "test_rmse": 0.0668,
+    "test_mae": 0.0535,
+    "mean_epistemic_std": 0.0325,
+    "interval_width_90": 0.0994
+  },
+  "module1_deep_macro_tft": {
+    "model_name": "MacroCrisisTFTNet (PyTorch)",
+    "seq_len": 12,
+    "mc_passes": 30,
+    "test_auroc_3m": 0.8005,
+    "test_auroc_6m": 0.787,
+    "test_brier_6m": 0.2083,
+    "test_rmse_pp_6m": 8.2385,
+    "test_mae_pp_6m": 6.3335,
+    "mc_dropout_90_coverage": 0.9306,
+    "mc_dropout_90_width_pp": 33.783,
+    "z_cal_scale": 7.472,
+    "attention_profile": {
+      "lags": [
+        "t-11",
+        "t-10",
+        "t-9",
+        "t-8",
+        "t-7",
+        "t-6",
+        "t-5",
+        "t-4",
+        "t-3",
+        "t-2",
+        "t-1",
+        "t (now)"
+      ],
+      "mean_attention_test": [
+        0.07333,
+        0.07497,
+        0.0783,
+        0.08034,
+        0.08013,
+        0.07979,
+        0.07998,
+        0.08058,
+        0.08325,
+        0.08637,
+        0.09297,
+        0.11219
+      ],
+      "mean_attention_spiral": [
+        0.08803,
+        0.08413,
+        0.08423,
+        0.08562,
+        0.08372,
+        0.08095,
+        0.08124,
+        0.08044,
+        0.07844,
+        0.07819,
+        0.08021,
+        0.09728
+      ],
+      "mean_attention_benign": [
+        0.05564,
+        0.06293,
+        0.06936,
+        0.07152,
+        0.0738,
+        0.07422,
+        0.0734,
+        0.08142,
+        0.09355,
+        0.10419,
+        0.11582,
+        0.12692
+      ]
+    }
+  },
+  "module2_bayesian_hmm_sv": {
+    "model_name": "Bayesian 3-State HMM + OU-SV",
+    "ffbs_posterior_draws": 500,
+    "particle_filter_particles": 400,
+    "test_crps": 0.3047,
+    "test_hdi_90_coverage": 0.9896,
+    "test_auroc_state2": 0.9976,
+    "test_brier_state2": 0.0254,
+    "test_auroc_ipc_6m": 0.6935,
+    "test_brier_ipc_6m": 0.2202,
+    "test_regime_accuracy": 0.9288,
+    "transition_matrix_mean": [
+      [
+        0.9216,
+        0.078,
+        0.0005
+      ],
+      [
+        0.0596,
+        0.856,
+        0.0845
+      ],
+      [
+        0.0003,
+        0.0708,
+        0.9289
+      ]
+    ],
+    "transition_matrix_std": [
+      [
+        0.008,
+        0.008,
+        0.0006
+      ],
+      [
+        0.0063,
+        0.0091,
+        0.0075
+      ],
+      [
+        0.0005,
+        0.0067,
+        0.0068
+      ]
+    ],
+    "crps_by_country": {
+      "ETH": 0.2368,
+      "SDN": 0.2693,
+      "SSD": 0.2373,
+      "SOM": 0.2658,
+      "KEN": 0.3147,
+      "MWI": 0.2615,
+      "MOZ": 0.3227,
+      "YEM": 0.2523,
+      "PAK": 0.2906,
+      "HTI": 0.343,
+      "AFG": 0.3011,
+      "SYR": 0.3213,
+      "COD": 0.2882,
+      "NGA": 0.2621,
+      "NER": 0.2869,
+      "MLI": 0.2979,
+      "BFA": 0.3602,
+      "TCD": 0.4492,
+      "ZWE": 0.2855,
+      "LBN": 0.3082,
+      "BGD": 0.33,
+      "MDG": 0.3365,
+      "UGA": 0.3594,
+      "ZMB": 0.3324
+    },
+    "hdi_coverage_by_country": {
+      "ETH": 1.0,
+      "SDN": 1.0,
+      "SSD": 1.0,
+      "SOM": 1.0,
+      "KEN": 1.0,
+      "MWI": 1.0,
+      "MOZ": 1.0,
+      "YEM": 1.0,
+      "PAK": 1.0,
+      "HTI": 1.0,
+      "AFG": 1.0,
+      "SYR": 1.0,
+      "COD": 1.0,
+      "NGA": 1.0,
+      "NER": 1.0,
+      "MLI": 1.0,
+      "BFA": 0.9583,
+      "TCD": 0.9167,
+      "ZWE": 1.0,
+      "LBN": 1.0,
+      "BGD": 1.0,
+      "MDG": 0.9583,
+      "UGA": 0.9583,
+      "ZMB": 0.9583
+    }
+  },
+  "module3_tabular_ml_conformal": {
+    "nominal_coverage": 0.9,
+    "calibration_size": 576,
+    "test_size": 576,
+    "conformal_reg_quantile": 12.1088,
+    "conformal_reg_coverage": 0.9375,
+    "conformal_reg_avg_width_pp": 30.299,
+    "conformal_cls_quantile": 0.8203,
+    "conformal_cls_coverage": 0.9427,
+    "conformal_cls_avg_set_size": 1.674,
+    "adaptive_diagnostics": {
+      "volatile_countries_count": 12,
+      "calm_countries_count": 12,
+      "volatile_reg_coverage": 0.9514,
+      "calm_reg_coverage": 0.9236,
+      "volatile_reg_avg_width_pp": 32.808,
+      "calm_reg_avg_width_pp": 27.789,
+      "volatile_cls_avg_set_size": 1.677,
+      "calm_cls_avg_set_size": 1.67,
+      "volatile_cls_coverage": 0.941,
+      "calm_cls_coverage": 0.9444
+    },
+    "top_features": [
+      {
+        "feature": "food_cpi_yoy_std6",
+        "importance": 319
+      },
+      {
+        "feature": "fx_depreciation_3m_std6",
+        "importance": 290
+      },
+      {
+        "feature": "tone_policy_hedging_std",
+        "importance": 281
+      },
+      {
+        "feature": "ipc3plus_share_pct",
+        "importance": 249
+      },
+      {
+        "feature": "tone_donor_fatigue",
+        "importance": 234
+      },
+      {
+        "feature": "fx_depreciation_3m_ma3",
+        "importance": 229
+      },
+      {
+        "feature": "sv_log_vol_mean_ma3",
+        "importance": 229
+      },
+      {
+        "feature": "tone_policy_hedging_mom3",
+        "importance": 220
+      },
+      {
+        "feature": "rainfall_spi",
+        "importance": 211
+      },
+      {
+        "feature": "tone_liquidity_stress",
+        "importance": 210
+      }
+    ],
+    "benchmark_table": [
+      {
+        "model": "LightGBM (Tabular ML)",
+        "auroc_6m": 0.8004,
+        "brier_6m": 0.1921,
+        "rmse_pp_6m": 8.1629,
+        "mae_pp_6m": 6.1068,
+        "coverage_90": 0.9375,
+        "uncertainty_method": "Split Conformal"
+      },
+      {
+        "model": "HistGradientBoosting (Tabular ML)",
+        "auroc_6m": 0.8007,
+        "brier_6m": 0.1928,
+        "rmse_pp_6m": 8.3261,
+        "mae_pp_6m": 6.2226,
+        "coverage_90": 0.9375,
+        "uncertainty_method": "Split Conformal"
+      },
+      {
+        "model": "Tabular Ensemble (LGB + HistGB + Conformal)",
+        "auroc_6m": 0.8026,
+        "brier_6m": 0.191,
+        "rmse_pp_6m": 8.2045,
+        "mae_pp_6m": 6.1359,
+        "coverage_90": 0.9375,
+        "uncertainty_method": "Locally Weighted Split Conformal"
+      },
+      {
+        "model": "MacroCrisisTFTNet (PyTorch Attention + Bi-GRU)",
+        "auroc_6m": 0.787,
+        "brier_6m": 0.2083,
+        "rmse_pp_6m": 8.2385,
+        "mae_pp_6m": 6.3335,
+        "coverage_90": 0.9306,
+        "uncertainty_method": "Calibrated MC Dropout (T=30)"
+      },
+      {
+        "model": "Bayesian 3-State HMM + OU-SV (FFBS + PF)",
+        "auroc_6m": 0.6935,
+        "brier_6m": 0.2202,
+        "rmse_pp_6m": null,
+        "mae_pp_6m": null,
+        "coverage_90": 0.9896,
+        "uncertainty_method": "90% Posterior HDI (N_p=400)"
+      }
+    ]
+  },
+  "module4_stochastic_stress": {
+    "n_sim_per_country": 1000,
+    "horizon_months": 6,
+    "trigger_threshold": 0.35,
+    "commitment_usd_baseline": 10000000.0,
+    "countries_triggered": 16,
+    "triggered_iso3": [
+      "SDN",
+      "LBN",
+      "SYR",
+      "ZWE",
+      "SSD",
+      "YEM",
+      "ETH",
+      "NGA",
+      "HTI",
+      "MWI",
+      "ZMB",
+      "COD",
+      "SOM",
+      "AFG",
+      "PAK",
+      "TCD"
+    ],
+    "mean_reactive_cvar95_triggered": 55.02,
+    "mean_buffer_cvar95_triggered": 54.11,
+    "mean_anticipatory_cvar95_triggered": 28.18,
+    "mean_cvar95_reduction_pp_triggered": 26.83,
+    "mean_add_beneficiaries_per_10m_triggered": 16803.0,
+    "top_risk_country": "Sudan",
+    "top_risk_reactive_cvar95": 64.82,
+    "top_risk_add_beneficiaries_10m": 26207.0
+  },
+  "module5_conformal_rag": {
+    "indexed_documents": 1200,
+    "indexed_section_chunks": 2400,
+    "svd_embedding_dim": 96,
+    "conformal_alpha": 0.1,
+    "calibration_queries": 36,
+    "test_in_domain_queries": 32,
+    "test_ood_queries": 4,
+    "conformal_quantile_q": 0.0215,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "ndcg_at_5": 1.0,
+    "conformal_coverage_at_90": 0.9375,
+    "ood_abstention_rate": 1.0,
+    "in_domain_false_abstention_rate": 0.0625
+  },
+  "module6_multi_agent_audit": {
+    "n_benchmark_queries": 6,
+    "in_domain_pass_rate": 1.0,
+    "total_numeric_claims_verified": 259,
+    "total_unverified_numeric_claims": 0,
+    "ood_abstention_verified": true,
+    "hallucination_injection_caught": true
+  },
+  "figures": {
+    "deep_macro_attention_tone": "deep_macro_attention_tone.png",
+    "bayesian_hmm_sv_regimes": "bayesian_hmm_sv_regimes.png",
+    "stochastic_stress_cvar_fan": "stochastic_stress_cvar_fan.png",
+    "multi_agent_rag_workflow": "multi_agent_rag_workflow.png"
+  },
+  "latest_watchlist_top10": [
+    {
+      "country_iso3": "AFG",
+      "country_name": "Afghanistan",
+      "region": "South Asia",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.2698,
+      "food_cpi_yoy": 41.442,
+      "fx_depreciation_3m": 14.535,
+      "ipc3plus_share_pct": 56.191,
+      "tone_policy_hedging": 0.8698,
+      "reactive_cvar95_pct": 48.57,
+      "anticipatory_cvar95_pct": 25.66,
+      "add_beneficiaries_per_10m": 11524.0
+    },
+    {
+      "country_iso3": "LBN",
+      "country_name": "Lebanon",
+      "region": "MENA",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.0584,
+      "food_cpi_yoy": 145.0,
+      "fx_depreciation_3m": 35.085,
+      "ipc3plus_share_pct": 61.898,
+      "tone_policy_hedging": 0.9003,
+      "reactive_cvar95_pct": 64.74,
+      "anticipatory_cvar95_pct": 35.07,
+      "add_beneficiaries_per_10m": 24576.0
+    },
+    {
+      "country_iso3": "HTI",
+      "country_name": "Haiti",
+      "region": "Latin America & Caribbean",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.5593,
+      "food_cpi_yoy": 66.181,
+      "fx_depreciation_3m": 21.062,
+      "ipc3plus_share_pct": 60.918,
+      "tone_policy_hedging": 0.8657,
+      "reactive_cvar95_pct": 55.07,
+      "anticipatory_cvar95_pct": 27.67,
+      "add_beneficiaries_per_10m": 16473.0
+    },
+    {
+      "country_iso3": "ETH",
+      "country_name": "Ethiopia",
+      "region": "East Africa",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.2462,
+      "food_cpi_yoy": 65.422,
+      "fx_depreciation_3m": 26.692,
+      "ipc3plus_share_pct": 47.759,
+      "tone_policy_hedging": 0.89,
+      "reactive_cvar95_pct": 56.23,
+      "anticipatory_cvar95_pct": 28.16,
+      "add_beneficiaries_per_10m": 16371.0
+    },
+    {
+      "country_iso3": "ZWE",
+      "country_name": "Zimbabwe",
+      "region": "Southern Africa",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.2477,
+      "food_cpi_yoy": 109.948,
+      "fx_depreciation_3m": 34.984,
+      "ipc3plus_share_pct": 49.924,
+      "tone_policy_hedging": 0.9087,
+      "reactive_cvar95_pct": 61.1,
+      "anticipatory_cvar95_pct": 31.04,
+      "add_beneficiaries_per_10m": 21880.0
+    },
+    {
+      "country_iso3": "SDN",
+      "country_name": "Sudan",
+      "region": "East Africa",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.1757,
+      "food_cpi_yoy": 145.0,
+      "fx_depreciation_3m": 40.567,
+      "ipc3plus_share_pct": 71.962,
+      "tone_policy_hedging": 0.9102,
+      "reactive_cvar95_pct": 64.82,
+      "anticipatory_cvar95_pct": 33.87,
+      "add_beneficiaries_per_10m": 26207.0
+    },
+    {
+      "country_iso3": "NGA",
+      "country_name": "Nigeria",
+      "region": "West Africa",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.2712,
+      "food_cpi_yoy": 65.697,
+      "fx_depreciation_3m": 20.766,
+      "ipc3plus_share_pct": 36.736,
+      "tone_policy_hedging": 0.8879,
+      "reactive_cvar95_pct": 55.13,
+      "anticipatory_cvar95_pct": 29.02,
+      "add_beneficiaries_per_10m": 16315.0
+    },
+    {
+      "country_iso3": "MWI",
+      "country_name": "Malawi",
+      "region": "Southern Africa",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.1754,
+      "food_cpi_yoy": 65.436,
+      "fx_depreciation_3m": 21.964,
+      "ipc3plus_share_pct": 40.745,
+      "tone_policy_hedging": 0.8871,
+      "reactive_cvar95_pct": 54.32,
+      "anticipatory_cvar95_pct": 27.5,
+      "add_beneficiaries_per_10m": 16063.0
+    },
+    {
+      "country_iso3": "ZMB",
+      "country_name": "Zambia",
+      "region": "Southern Africa",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.2475,
+      "food_cpi_yoy": 39.797,
+      "fx_depreciation_3m": 21.542,
+      "ipc3plus_share_pct": 29.377,
+      "tone_policy_hedging": 0.8724,
+      "reactive_cvar95_pct": 50.74,
+      "anticipatory_cvar95_pct": 26.24,
+      "add_beneficiaries_per_10m": 12835.0
+    },
+    {
+      "country_iso3": "SYR",
+      "country_name": "Syria",
+      "region": "MENA",
+      "date": "2025-12-01",
+      "hmm_p_state2": 1.0,
+      "hmm_map_regime": 2,
+      "sv_log_vol_mean": -0.3257,
+      "food_cpi_yoy": 116.043,
+      "fx_depreciation_3m": 32.546,
+      "ipc3plus_share_pct": 73.093,
+      "tone_policy_hedging": 0.9062,
+      "reactive_cvar95_pct": 62.32,
+      "anticipatory_cvar95_pct": 30.92,
+      "add_beneficiaries_per_10m": 23061.0
+    }
+  ]
+}

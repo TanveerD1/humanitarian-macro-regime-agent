@@ -1,0 +1,98 @@
+{
+  "model_name": "Bayesian 3-State HMM + OU-SV",
+  "ffbs_posterior_draws": 500,
+  "particle_filter_particles": 400,
+  "test_crps": 0.3047,
+  "test_hdi_90_coverage": 0.9896,
+  "test_auroc_state2": 0.9976,
+  "test_brier_state2": 0.0254,
+  "test_auroc_ipc_6m": 0.6935,
+  "test_brier_ipc_6m": 0.2202,
+  "test_regime_accuracy": 0.9288,
+  "transition_matrix_mean": [
+    [
+      0.9216,
+      0.078,
+      0.0005
+    ],
+    [
+      0.0596,
+      0.856,
+      0.0845
+    ],
+    [
+      0.0003,
+      0.0708,
+      0.9289
+    ]
+  ],
+  "transition_matrix_std": [
+    [
+      0.008,
+      0.008,
+      0.0006
+    ],
+    [
+      0.0063,
+      0.0091,
+      0.0075
+    ],
+    [
+      0.0005,
+      0.0067,
+      0.0068
+    ]
+  ],
+  "crps_by_country": {
+    "ETH": 0.2368,
+    "SDN": 0.2693,
+    "SSD": 0.2373,
+    "SOM": 0.2658,
+    "KEN": 0.3147,
+    "MWI": 0.2615,
+    "MOZ": 0.3227,
+    "YEM": 0.2523,
+    "PAK": 0.2906,
+    "HTI": 0.343,
+    "AFG": 0.3011,
+    "SYR": 0.3213,
+    "COD": 0.2882,
+    "NGA": 0.2621,
+    "NER": 0.2869,
+    "MLI": 0.2979,
+    "BFA": 0.3602,
+    "TCD": 0.4492,
+    "ZWE": 0.2855,
+    "LBN": 0.3082,
+    "BGD": 0.33,
+    "MDG": 0.3365,
+    "UGA": 0.3594,
+    "ZMB": 0.3324
+  },
+  "hdi_coverage_by_country": {
+    "ETH": 1.0,
+    "SDN": 1.0,
+    "SSD": 1.0,
+    "SOM": 1.0,
+    "KEN": 1.0,
+    "MWI": 1.0,
+    "MOZ": 1.0,
+    "YEM": 1.0,
+    "PAK": 1.0,
+    "HTI": 1.0,
+    "AFG": 1.0,
+    "SYR": 1.0,
+    "COD": 1.0,
+    "NGA": 1.0,
+    "NER": 1.0,
+    "MLI": 1.0,
+    "BFA": 0.9583,
+    "TCD": 0.9167,
+    "ZWE": 1.0,
+    "LBN": 1.0,
+    "BGD": 1.0,
+    "MDG": 0.9583,
+    "UGA": 0.9583,
+    "ZMB": 0.9583
+  }
+}

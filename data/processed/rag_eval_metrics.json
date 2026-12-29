@@ -1,0 +1,16 @@
+{
+  "indexed_documents": 1200,
+  "indexed_section_chunks": 2400,
+  "svd_embedding_dim": 96,
+  "conformal_alpha": 0.1,
+  "calibration_queries": 36,
+  "test_in_domain_queries": 32,
+  "test_ood_queries": 4,
+  "conformal_quantile_q": 0.0102,
+  "recall_at_5": 1.0,
+  "mrr_at_5": 0.9844,
+  "ndcg_at_5": 0.9925,
+  "conformal_coverage_at_90": 0.9062,
+  "ood_abstention_rate": 1.0,
+  "in_domain_false_abstention_rate": 0.0938
+}
